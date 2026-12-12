@@ -17,7 +17,7 @@ I add solutions as I solve them, each with a short note on the approach and its 
 | Recursion | 0 |
 | Stacks and queues | 0 |
 | Two pointers and sliding window | 0 |
-| LeetCode 75 | 2 |
+| LeetCode 75 | 3 |
 
 ## Structure
 
