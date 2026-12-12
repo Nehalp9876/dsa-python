@@ -8,9 +8,9 @@ I add solutions as I solve them, each with a short note on the approach and its 
 
 | Topic | Solved |
 |---|---|
-| Basics | 1 |
+| Basics | 0 |
 | Sorting | 0 |
-| Arrays | 0 |
+| Arrays | 1 |
 | Binary search | 0 |
 | Strings | 0 |
 | Linked list | 0 |
