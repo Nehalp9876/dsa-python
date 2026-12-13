@@ -10,9 +10,9 @@ I add solutions as I solve them, each with a short note on the approach and its 
 |---|---|
 | Basics | 0 |
 | Sorting | 1 |
-| Arrays | 1 |
+| Arrays | 2 |
 | Binary search | 1 |
-| Strings | 0 |
+| Strings | 1 |
 | Linked list | 0 |
 | Recursion | 0 |
 | Stacks and queues | 0 |
