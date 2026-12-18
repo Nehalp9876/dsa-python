@@ -12,7 +12,7 @@ I add solutions as I solve them, each with a short note on the approach and its 
 | Sorting | 1 |
 | Arrays | 6 |
 | Binary search | 1 |
-| Strings | 4 |
+| Strings | 5 |
 | Linked list | 0 |
 | Recursion | 0 |
 | Stacks and queues | 0 |
