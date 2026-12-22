@@ -11,7 +11,7 @@ I add solutions as I solve them, each with a short note on the approach and its 
 | Basics | 6 |
 | Sorting | 1 |
 | Arrays | 10 |
-| Binary search | 2 |
+| Binary search | 3 |
 | Strings | 5 |
 | Linked list | 0 |
 | Recursion | 1 |
