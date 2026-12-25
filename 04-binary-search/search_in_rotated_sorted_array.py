@@ -11,7 +11,19 @@
 #
 # Time: O(n)
 # Space: O(1)
-
+#
+# Better ideas to learn:
+# Modified Binary Search:
+# Find the middle element of the current search range.
+# Determine which half of the array is sorted.
+# Check whether the target lies within that sorted half.
+# Narrow the search range accordingly.
+#
+# This achieves O(log n) time and O(1) space.
+#
+# Key concepts:
+# Linear search, rotated sorted arrays,
+# binary search, array indexing.
 
 class Solution:
     def search(self, nums, k):
