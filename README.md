@@ -8,7 +8,7 @@ I add solutions as I solve them, each with a short note on the approach and its 
 
 | Topic | Solved |
 |---|---|
-| Basics | 8 |
+| Basics | 9 |
 | Sorting | 2 |
 | Arrays | 12 |
 | Binary search | 5 |
