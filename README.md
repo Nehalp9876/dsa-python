@@ -15,7 +15,7 @@ I add solutions as I solve them, each with a short note on the approach and its 
 | Strings | 5 |
 | Linked list | 0 |
 | Recursion | 2 |
-| Stacks and queues | 0 |
+| Stacks and queues | 1 |
 | Two pointers and sliding window | 0 |
 | LeetCode 75 | 4 |
 
