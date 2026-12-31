@@ -10,7 +10,7 @@ I add solutions as I solve them, each with a short note on the approach and its 
 |---|---|
 | Basics | 9 |
 | Sorting | 2 |
-| Arrays | 18 |
+| Arrays | 19 |
 | Binary search | 5 |
 | Strings | 5 |
 | Linked list | 0 |
