@@ -9,7 +9,7 @@ I add solutions as I solve them, each with a short note on the approach and its 
 | Topic | Solved |
 |---|---|
 | Basics | 10 |
-| Sorting | 2 |
+| Sorting | 3 |
 | Arrays | 19 |
 | Binary search | 5 |
 | Strings | 5 |
