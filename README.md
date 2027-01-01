@@ -14,7 +14,7 @@ I add solutions as I solve them, each with a short note on the approach and its 
 | Binary search | 5 |
 | Strings | 5 |
 | Linked list | 0 |
-| Recursion | 2 |
+| Recursion | 3 |
 | Stacks and queues | 1 |
 | Two pointers and sliding window | 0 |
 | LeetCode 75 | 4 |
